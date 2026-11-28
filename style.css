@@ -1,0 +1,120 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: Arial, sans-serif;
+}
+
+body {
+ background-color: #f2f4f8;
+ color: #222;
+}
+
+.header {
+ background-color: #4a6cf7;
+ color: white;
+ text-align: center;
+ padding: 40px 20px;
+}
+
+.header h1 {
+ font-size: 34px;
+ margin-bottom: 8px;
+}
+
+.container {
+ max-width: 900px;
+ margin: 30px auto;
+ padding: 0 15px;
+ display: flex;
+ gap: 20px;
+ flex-wrap: wrap;
+}
+
+.carte {
+ background-color: white;
+ padding: 25px;
+ border-radius: 15px;
+ text-align: center;
+ flex: 1;
+ min-width: 260px;
+ box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.carte img {
+ border-radius: 50%;
+ margin-bottom: 15px;
+}
+
+.carte h2 {
+ margin-bottom: 5px;
+}
+
+.statut {
+ background-color: #e6f9ed;
+ color: #1a9e1a;
+ display: inline-block;
+ padding: 5px 12px;
+ border-radius: 20px;
+ font-weight: bold;
+ margin: 10px 0;
+}
+
+.infos {
+ background-color: white;
+ padding: 25px;
+ border-radius: 15px;
+ flex: 2;
+ min-width: 300px;
+ box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.infos h2 {
+ margin-bottom: 20px;
+}
+
+label {
+ display: block;
+ margin-bottom: 5px;
+ font-weight: bold;
+}
+
+input {
+ width: 100%;
+ padding: 11px;
+ margin-bottom: 15px;
+ border: 1px solid #ddd;
+ border-radius: 8px;
+}
+
+.bouton {
+ background-color: #4a6cf7;
+ color: white;
+ border: none;
+ padding: 12px 20px;
+ border-radius: 8px;
+ cursor: pointer;
+ font-size: 15px;
+ width: 100%;
+}
+
+.bouton-vert {
+ background-color: #1a9e4b.;
+}
+
+.bouton:hover {
+ opacity: 0.9;
+}
+
+.footer {
+ text-align: center;
+ padding: 20px;
+ color: #888;
+}
+.carte img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
